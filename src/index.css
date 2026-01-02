@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.card .cardbutton {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card .cardbutton button {
+    background: #fff;
+    pointer-events: visible;
+}
+
+.card .cardimage .cardbutton {
+    display: block;
+    opacity: 0;
+    pointer-events: all;
+}
+
+.card .cardimage img {
+    pointer-events: all;
+}
+
+.card .cardimage:hover .cardbutton {
+    pointer-events: all;
+    opacity: 1;
+    transition: all 0.5s;
+    transform: translateY(-100%);
+}
+
+.navbar .shophover {
+    animation-name: toptobottum;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0s;
+}
+
+.navbar .abouthover {
+    animation-name: toptobottum;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in;
+}
+
+.brand .brandfirst .brandpopup {
+    animation-name: toptobottum;
+    animation-duration: 0.3s;
+    animation-timing-function: ease-in;    
+}
+
+@keyframes toptobottum {
+    0% {
+        opacity: 0;
+        transform: translateY(-30%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}

@@ -1,0 +1,18 @@
+#navbar {
+    position: sticky;
+    top: 0;
+}
+
+.navbar .nav {
+    position: sticky;
+    top: 0%;
+}
+
+.first {
+    position: absolute;
+    top: 10%;
+    left: 0%;
+    width: 100%;
+    height: 50%;
+    background-color: red;
+}

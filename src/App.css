@@ -1,0 +1,1665 @@
+.arrowdiv:hover {
+    animation: arrowdivhover;
+    animation-duration: 0.5s;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+    padding: 1.25rem;
+}
+
+.arrowdiv:hover .arrow,
+.exitlogout:hover .arrow,
+.update:hover .arrow,
+.delete:hover .arrow {
+    animation-name: arrowhover;
+    animation-timing-function: ease-out;
+    animation-duration: 0.5s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+    transition: all;
+}
+
+.exitlogout:hover {
+    animation: arrowdivhover;
+    animation-duration: 0.5s;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+/* .update:hover .arrow,
+.delete:hover .arrow {
+    animation-name: arrowhover;
+    animation-timing-function: ease-out;
+    animation-duration: 0.5s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+    transition: all;
+} */
+
+.update:hover {
+    animation: updatehover;
+    animation-duration: 0.5s;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.delete:hover {
+    animation: deletehover;
+    animation-duration: 0.5s;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+@keyframes arrowdivhover {
+    0% {
+        opacity: 0;
+        background-color: transparent;
+        /* transform: scale(0%); */
+        /* transform: translateY(-30%); */
+    }
+
+    50% {
+        opacity: 0.5;
+        background-color: rgba(0, 0, 0, 0.3);
+        /* transform: scale(50%); */
+        /* transform: translateY(0%); */
+    }
+
+    100% {
+        opacity: 1;
+        background-color: rgba(0, 0, 0, 0.7);
+        /* transform: scale(100%); */
+        /* transform: translateY(-30%); */
+    }
+}
+
+@keyframes arrowhover {
+    0% {
+        opacity: 0;
+        transform: scale(0%);
+    }
+
+    50% {
+        opacity: 0.5;
+        /* background-color: rgba(0, 0, 0, 0.3); */
+        transform: scale(50%);
+        /* transform: translateY(0%); */
+    }
+
+    100% {
+        opacity: 1;
+        /* background-color: rgba(0, 0, 0, 0.7); */
+        transform: scale(100%);
+        /* transform: translateY(-30%); */
+    }
+
+}
+
+@keyframes updatehover {
+    0% {
+        opacity: 0;
+        background-color: transparent;
+    }
+
+    50% {
+        opacity: 0.5;
+        background-color: rgba(59, 131, 246, 0.5);
+        /* transform: scale(50%); */
+        /* transform: translateY(0%); */
+    }
+
+    100% {
+        opacity: 1;
+        background-color: rgb(59 130 246);
+        /* transform: scale(100%); */
+        /* transform: translateY(-30%); */
+    }
+}
+
+@keyframes deletehover {
+    0% {
+        opacity: 0;
+        background-color: transparent;
+    }
+
+    50% {
+        opacity: 0.5;
+        background-color: rgba(239, 68, 68, 0.5);
+        /* transform: scale(50%); */
+        /* transform: translateY(0%); */
+    }
+
+    100% {
+        opacity: 1;
+        background-color: rgb(239 68 68);
+        /* transform: scale(100%); */
+        /* transform: translateY(-30%); */
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    @keyframes toptobottum {
+        0% {
+            opacity: 0;
+            transform: translateY(-30%);
+        }
+
+        100% {
+            opacity: 1;
+            transform: translateY(0%);
+        }
+    }
+
+    * {
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: fit-content;
+        /* overflow-x: hidden; */
+    }
+
+    .navbar {
+        width: 100%;
+        /* position: fixed; */
+        z-index: 50;
+        position: sticky;
+        top: 0;
+        left: 0;
+        /* background-color: red; */
+    }
+
+    .navbar .nav {
+        padding: 0 0;
+        width: 100%;
+        height: 10vh;
+        z-index: 50;
+        position: sticky;
+        top: 0;
+    }
+
+    div.navbar p:first-child {
+        height: 30px;
+    }
+
+    .navbar .nav .navmenu {
+        display: block;
+        height: 40%;
+        width: 10%;
+        text-align: start;
+    }
+
+    .navbar .nav .navbarstart {
+        width: fit-content;
+    }
+
+    .navbar .nav .navbarstart img {
+        width: 60%;
+        height: 60%;
+    }
+
+    .navbar .nav .navbarmiddle {
+        display: none;
+    }
+
+    .navbar .nav .navbarend {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-right: 10px;
+        /* background-color: pink; */
+        /* height: 100%; */
+        /* height: fit-content; */
+    }
+
+    .navbar .nav .navbarend span:nth-child(2) {
+        height: 60%;
+        width: 60%;
+        /* background-color: red; */
+        padding: 0;
+    }
+
+    .navbar .nav .navbarend span:last-child {
+        height: 60%;
+        width: 60%;
+        /* background-color: purple; */
+        padding: 0;
+        margin: 0;
+    }
+
+    .navbar .nav .navbarend span:last-child .exitlogout {
+        padding: 0;
+        margin: 0;
+        height: 100%;
+        width: 100%;
+        /* background-color: antiquewhite; */
+    }
+
+    .navbar .nav .navbarend span:nth-child(1) {
+        display: none;
+    }
+
+    .navbar .nav .navbarend .profilename {
+        display: none;
+    }
+
+    /* /////////////////////////////////////////////////////////////////////////////////////////////// */
+    .navbar .login {
+        background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    .navbar .login form,
+    .navbar .register form {
+        width: 90%;
+        padding-left: 0%;
+        padding-right: 0%;
+        padding-bottom: 8%;
+        padding-top: 11%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar .login form .useradmin .user,
+    .navbar .login form .useradmin .admin {
+        text-align: center;
+        font-size: large;
+    }
+
+    .navbar .login form .inputs,
+    .navbar .login form .password,
+    .navbar .login form .submit,
+    .navbar .register form .inputs,
+    .navbar .register form .password,
+    .navbar .register form .submit {
+        /* background-color: red; */
+        width: 80%;
+    }
+
+    .navbar .login form .nothaveaccount,
+    .navbar .register form .allreadyaccount {
+        width: 80%;
+        text-align: center;
+    }
+
+    .navbar .login form .IoMdEye,
+    .navbar .login form .IoMdEyeOff,
+    .navbar .register form .IoMdEye,
+    .navbar .register form .IoMdEyeOff {
+        width: 12%;
+        bottom: 0.4rem;
+        right: 0.75rem;
+    }
+
+    .navbar .login form .loginclose {
+        /* width: 100%; */
+        width: 13%;
+
+        padding: 0;
+        margin: 0;
+    }
+
+    .navbar .register form .registerclose h1 {
+        font-size: x-large;
+    }
+
+    .navbar .register form .registerclose .close {
+        width: 20%;
+    }
+
+    /* //////////////////////////////////////////////////////////////////////////////////// */
+    .slider {
+        display: block;
+        height: 100vh;
+        width: 100%;
+        background-color: white;
+    }
+
+    .slider .slidercontent {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        top: 50%;
+        left: 0%;
+        margin: auto;
+        padding: 10px;
+    }
+
+    .slider .slidercontent h1:first-child,
+    .slider .slidercontent h1:nth-child(2),
+    .slider .slidercontent h1:nth-child(3) {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-items: center;
+        text-align: center;
+        white-space: wrap;
+        padding: 0 0;
+        width: 75%;
+    }
+
+    .slider .slidercontent h1:nth-child(2) {
+        font-size: 4.1vh;
+        width: 100%;
+        letter-spacing: 0.1rem;
+        padding: 10px 0;
+    }
+
+    .slider .slidercontent h1:nth-child(3) {
+        font-size: x-small;
+        width: 80%;
+    }
+
+    .slider .slidercontent button {
+        width: 70%;
+    }
+
+    .slider .sliderimage img {
+        object-fit: cover;
+    }
+
+    .timebar {
+        display: flex;
+        flex-direction: column;
+        padding-top: 100px;
+        padding: 13% 0;
+    }
+
+    .timebar .timebarstart {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-items: center;
+        text-align: center;
+        padding: 0% 0%;
+    }
+
+    .timebar .timebarstart P:nth-child(2) {
+        display: flex;
+        font-size: large;
+        white-space: wrap;
+        width: 80%;
+    }
+
+    .timebar .timebarstart P:nth-child(3) {
+        font-size: medium;
+        margin: 0 0;
+    }
+
+    .timebar .timebarmiddle {
+        display: flex;
+        width: 100%;
+        padding: 2% 0;
+        margin: 4% 0;
+        gap: 0%;
+    }
+
+    .timebar .timebarmiddle p {
+        font-size: small;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+    }
+
+    .timebar .timebarmiddle h1 {
+        width: fit-content;
+        width: 20%;
+        padding: 0 0;
+        margin: 0 0;
+    }
+
+    .timebar .timebarmiddle p span:nth-child(1) {
+        width: fit-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: x-large;
+        padding: 0 0;
+        margin: 0 0;
+    }
+
+    .timebar .timebarmiddle p span:nth-child(2) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 0;
+        margin: 0 0;
+        font-size: 2.5vh;
+    }
+
+    .timebar .timebarend {
+        padding: 0;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .timebar .timebarend button {
+        width: 65%;
+    }
+
+    .product {
+        position: relative;
+        width: 100%;
+        height: fit-content;
+        overflow-x: scroll;
+        display: flex;
+        margin: 0;
+        padding: 0 20px 0 10px;
+        scroll-snap-type: x mandatory;
+        scroll-padding-left: 10px;
+        gap: 4%;
+    }
+
+    .product .productfirst,
+    .product .productmiddle {
+        width: 50%;
+        height: fit-content;
+        padding: 0 0;
+        margin: 0 0;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        scroll-snap-align: start;
+        overflow-x: scroll;
+        flex-shrink: 0;
+    }
+
+    .product .productfirst p {
+        display: none;
+    }
+
+    .product .productfirst .productfirstimg,
+    .product .productmiddle .productfirstimg {
+        padding: 0 0;
+        height: 70%;
+        width: 100%;
+    }
+
+    .product .productfirst .productfirstimg img,
+    .product .productmiddle .productfirstimg img {
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+        object-fit: cover;
+    }
+
+    .product .productmiddle p {
+        display: none;
+    }
+
+    .productbutton {
+        width: 70%;
+        margin: auto;
+    }
+
+    .maincard {
+        height: 100%;
+        width: 100%;
+        padding: 2% 2% 0 2%;
+    }
+
+    .cards {
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: start;
+        scroll-snap-type: x mandatory;
+        gap: 6%;
+    }
+
+    .cards .card {
+        width: 47%;
+        padding: 0;
+        margin: 0;
+        scroll-snap-align: start;
+    }
+
+    .cards .card .cardimage {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .cards .card .cardbutton {
+        display: none;
+
+    }
+
+    .cards .card .cardbuttons h1 {
+        width: fit-content;
+        display: flex;
+        align-items: center;
+        white-space: wrap;
+        gap: 10%;
+    }
+
+    .maincard Button {
+        width: 60%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .brand {
+        position: relative;
+        width: 100%;
+        height: fit-content;
+        padding: 0 0;
+        margin: 0 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0%;
+    }
+
+    .brand .brandfirst {
+        position: relative;
+        width: 100%;
+        padding: 5%;
+        padding-bottom: 0;
+    }
+
+    .brand .brandfirst img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .brand .brandfirst .brandfirstplus {
+        position: absolute;
+        top: 8%;
+        right: 9%;
+        width: fit-content;
+        border-radius: 50%;
+        padding: 8px;
+        z-index: 20;
+    }
+
+    .brand .brandfirst .brandpopup {
+        position: absolute;
+        top: 7%;
+        width: 86%;
+        left: 6.5;
+        width: 87%;
+        height: fit-content;
+        padding: 0;
+        z-index: 10;
+        animation: toptobottum 0.5s ease-in-out;
+    }
+
+    .brand .brandfirst .brandpopup .brandpopuptitle {
+        padding: 10% 5%;
+    }
+
+    .brand .brandfirst .brandpopup .brandpopupcontent {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .brand .brandfirst .brandpopup .brandpopupcontent .brandpopupimage {
+        object-fit: cover;
+        width: 80%;
+        height: 80%;
+    }
+
+    .brand .brandfirst .brandpopup .brandpopupcontent:nth-last-child(3) {
+        display: none;
+    }
+
+    .brand .brandsecond {
+        padding: 5%;
+        margin: 0%;
+        height: fit-content;
+        height: 89vh;
+    }
+
+    .brand .brandsecond .brandsecondcontent {
+        width: 100%;
+        height: fit-content;
+        white-space: wrap;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .brand .brandsecond .brandsecondcontent h1 {
+        width: 110%;
+        letter-spacing: 4px;
+    }
+
+    .brand .brandsecond .brandsecondcontent p {
+        width: 110%;
+        padding: 5% 0;
+        display: flex;
+        white-space: wrap;
+        letter-spacing: 2px;
+        line-height: normal;
+        height: fit-content;
+    }
+
+    .brand .brandsecond img {
+        padding: 0;
+        margin: 0;
+        height: fit-content;
+        overflow: hidden;
+        width: 100%;
+        height: 70%;
+        object-fit: cover;
+        min-height: fit-content;
+    }
+
+    .story {
+        width: 100%;
+        height: fit-content;
+        padding: 0 0;
+        margin: 20% 0;
+        margin-bottom: 0;
+    }
+
+    .story .storypart {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        flex-direction: column-reverse;
+    }
+
+    .story .storypart .storyfirst {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .story .storypart .storyfirst h1 {
+        white-space: wrap;
+        letter-spacing: 2px;
+    }
+
+    .story .storypart .storyfirst h1:nth-child(2) {
+        width: 90%;
+        padding: 0;
+        padding-top: 4%;
+        margin: 0;
+        letter-spacing: 2px;
+        font-size: 3.7vh;
+        line-height: normal;
+        text-align: center;
+    }
+
+    .story .storypart .storyfirst div {
+        padding: 5% 6%;
+    }
+
+    .story .storypart .storysecond {
+        width: 100%;
+        height: 100%;
+
+    }
+
+    .secondstory {
+        width: 100%;
+        height: 100%;
+        padding: 0%;
+        margin: 5% 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .secondstory .secondstorypart {
+        padding: 0%;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        white-space: nowrap;
+    }
+
+    .secondstory .secondstorypart .secondstorytitle {
+        padding: 5%;
+        margin: 0;
+        font-size: 4vh;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent {
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        /* align-items: center; */
+        /* justify-content: center */
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent1 {
+        padding: 0 5%;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 {
+        padding: 10%;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        white-space: wrap;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 p:nth-child(2) {
+        font-size: 4vh;
+        padding: 0;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 p:nth-child(3) {
+        padding: 0;
+        font-size: 3vh;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .size {
+        white-space: wrap;
+        padding: 5% 0;
+        width: 100%;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .size h1 {
+        font-size: 2.7vh;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .size .sizer {
+        white-space: wrap;
+        width: 100%;
+        padding: 5%;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .color {
+        padding: 5% 0;
+        margin: 0;
+        width: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 0;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .color .inputcolor {
+        padding: 0;
+        margin: 5% 0;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-items: center;
+        font-size: 2.5vh;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .quantity {
+        padding: 5% 0 5% 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        /* background-color: red; */
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .quantity .quantitybutton {
+        width: 100%;
+        /* padding: 0 0 0 0; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        padding: 0 2%;
+
+
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .quantity .quantitybutton .quantityplusminus .FiMinus,
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .quantity .quantitybutton .quantityplusminus .FiPlus {
+        height: 50%;
+        width: 50%;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .quantity .addtocartbutton {
+        width: 100%;
+    }
+
+    /* .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .quantity Button {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 3% 0;
+        padding: 0;
+        background-color: pink;
+    } */
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .quantity .shop {
+        padding: 5% 3%;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        width: 100%;
+        gap: 0%;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .quantity .shop h1 {
+        width: fit-content;
+        flex-shrink: 0;
+        font-size: x-large;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .quantity .shop .shopsvg {
+        width: 100%;
+        padding: 0;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .line {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 .line div {
+        padding: 2%;
+        width: 1px;
+        height: 1px;
+    }
+
+    .secondstory .secondstorypart .secondstorycontent .secondstorycontent2 h1:nth-last-child(3) {
+        width: 100%;
+        height: 100%;
+        padding: 5% 0;
+    }
+
+    .secondbrand {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0;
+        text-align: center;
+    }
+
+    .secondbrand h1 {
+        padding: 0;
+        width: 100%;
+    }
+
+    .secondbrand .secondbrandcontent {
+        padding: 5%;
+        width: 90%;
+        display: flex;
+        white-space: wrap;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .secondbrand Button {
+        width: 70%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .people {
+        height: 100%;
+        width: 100%;
+        padding: 2% 2% 0 2%;
+    }
+
+    .people Button {
+        width: 60%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .video {
+        width: 100%;
+        height: 150%;
+        padding: 0 0;
+        margin: 10% 0;
+        object-fit: cover;
+    }
+
+    .subscribe {
+        width: 100%;
+        height: 100%;
+        padding: 5% 0;
+        margin: 0;
+    }
+
+    .subscribe .subscribepart {
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .subscribe .subscribepart .subscribepartimage {
+        width: 100%;
+        height: 35vh;
+        padding: 5%;
+    }
+
+    .subscribe .subscribepart .subscribepartimage img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .subscribe .subscribepart .subscribepartcontent {
+        width: 90%;
+        height: fit-content;
+        text-align: center;
+    }
+
+    .subscribe .subscribepart .subscribepartcontent svg {
+        display: none;
+    }
+
+    .subscribe .subscribepart .subscribepartcontent input {
+        width: 100%;
+        margin: 10% 20%;
+        height: 100%;
+    }
+
+    .subscribe .subscribepart .subscribepartcontent Button {
+        width: 60%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .newses {
+        width: 100%;
+        height: 100%;
+        padding: 10% 0 0 0;
+        margin: 10% 0 0 0;
+    }
+
+    .newses h1 {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        font-size: 3vh;
+    }
+
+    .newses h1:first-child {
+        justify-content: center;
+    }
+
+    .newsespart {
+        padding: 0 5%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .newsespart .news {
+        width: 100%;
+        height: 100%;
+    }
+
+    .newsespart .news h1 {
+        font-size: 2.4vh;
+    }
+
+    .newsespart .news h1:last-child {
+        font-size: 2vh;
+    }
+
+    .newses Button {
+        width: 60%;
+    }
+
+    .footer {
+        width: 100%;
+        height: 100%;
+        padding: 10% 0 0;
+        margin: 0;
+        overflow: hidden;
+        /* background-color: purple/; */
+    }
+
+    .footer .footertop {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        padding: 0 0 10% 0;
+    }
+
+    .footer .footertop .footertoppart {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        font-size: 2vh;
+    }
+
+    .footer .footertop .footertoppart .footertoppartcontent {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        width: fit-content;
+        height: 100%;
+        padding: 0;
+        white-space: nowrap;
+    }
+
+    .footer .footermiddle {
+        width: 100%;
+        height: 100%;
+        padding: 0 0 10% 0;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 0;
+        border-top: 1px solid black;
+        border-bottom: 1px solid rgba(141, 141, 141, 0.627);
+
+    }
+
+    .footer .footermiddle .footerfirst {
+        width: 100%;
+        height: 100%;
+        padding: 10% 0 0 0;
+        margin: 0;
+        text-align: center;
+        display: flex;
+        align-items: center;
+    }
+
+    .footer .footermiddle .footerfirst h1 {
+        font-size: 2.3vh;
+    }
+
+    .footer .footermiddle .footerfirst div {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer .footermiddle .footerfirst div img {
+        height: 4vh;
+        width: 4vh;
+    }
+
+    .footer .footermiddle .footercontent {
+        white-space: nowrap;
+        width: 100%;
+        height: 100%;
+        padding: 10% 0;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .footer .footermiddle .footercontent button {
+        width: 60%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer .footermiddle .footercontent .footercontentlink {
+        display: flex;
+        gap: 1.5vh;
+    }
+
+    .footer .footermiddle .footercontent:last-child {
+        padding: 10%;
+    }
+
+    .footer .footermiddle .footercontent:last-child h1 {
+        width: 100%;
+        white-space: wrap;
+        line-height: normal;
+    }
+
+    .footer .footerend {
+        width: 100%;
+        height: 100%;
+        padding: 10% 0 0;
+        margin: 0;
+        display: flex;
+        /* align-items: center; */
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .footer .footerend .footerend1 {
+        width: 100%;
+        height: 100%;
+        padding: 0 0;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .footer .footerend .footerend1 .countryvalue {
+        white-space: nowrap;
+    }
+
+    .footer .footerend .footerend1 .country {
+        width: 80%;
+        bottom: 9.8%;
+        left: 8.5%;
+    }
+
+    .footer .footerend .footerend1 .languagevalue {
+        white-space: nowrap;
+    }
+
+    .footer .footerend .footerend1 .language {
+        width: 40%;
+        bottom: 9.8%;
+        left: 57.5%;
+    }
+
+    .footer .footerend .footerend2 {
+        padding: 5%;
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer .footerend .footerend3 {
+        width: 60%;
+        height: 100%;
+        padding: 10px 10px;
+        margin: 10px 0 5px 0;
+        font-size: 3vh;
+        white-space: nowrap;
+    }
+
+    .footer .footerend .footerend3 .hart {
+        height: 5vh;
+        width: 5vh;
+        padding: 0;
+        font-size: 5vh;
+    }
+
+    .carddetail {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+    }
+
+    .carddetail .carddetailpart {
+        width: 100%;
+        height: 100%;
+        padding: 10% 0;
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart1 {
+        height: 65vh;
+        width: 90%;
+        margin: auto;
+        padding: 0 0 10% 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart1 img {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        object-fit: cover;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 {
+        height: 100%;
+        width: 100%;
+        padding: 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 h1 {
+        /* white-space: nowrap; */
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .header {
+        width: 100%;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .header h1 {
+        white-space: nowrap;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .header h1:nth-child(2) {
+        padding: 10px 0px;
+        width: 1%;
+        height: 100%;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .title {
+        width: 100%;
+        font-size: 3.5vh;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .price {
+        width: 100%;
+        font-size: 3vh;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .star {
+        /* padding: 0; */
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .size {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 5px;
+        width: 90%;
+        padding: 5% 0%;
+        margin: auto;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .size h1 {
+        padding: 0 9%;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .sizer {
+        width: fit-content;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .color {
+        width: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 2vh;
+        padding: 0 30px;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .color h3 {
+        border-radius: 50%;
+        width: 100%;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .color h3 h4 {
+        width: 100%;
+        padding: 9px 8px;
+        border-radius: 50%;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .endcontent {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .endcontent .quantitybutton {
+        width: 100%;
+        padding: 5% 10% 5% 0;
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+    }
+
+
+    .carddetail .carddetailpart .carddetailpart2 .endcontent .shop {
+        padding: 5%;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        height: 100%;
+        width: 100%;
+        gap: 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .endcontent .shop .shopsvg {
+        width: 100%;
+        padding: 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .payment {
+        width: 100%;
+        padding: 5% 0;
+        text-align: center;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .location {
+        width: 90%;
+        padding: 0%;
+        margin: 5%;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .location .locationlogo {
+        padding: 0;
+        width: 8vh;
+        height: 5vh;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .lastcards {
+        width: fit-content;
+        height: fit-content;
+        padding: 5% 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .lastcards p {
+        text-align: center;
+        padding: 5% 0;
+        /* background-color: red; */
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .lastcards .cards {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        align-items: start;
+        justify-content: center;
+        gap: 0;
+        padding: 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .lastcards .cards .card .cardimage {
+        height: 90%;
+        width: 90%;
+        margin: auto;
+        /* background-color: red; */
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .lastcards .cards .card .cardbuttons {
+        width: 90%;
+        height: 100%;
+        margin: auto;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .lastcards .cards .card .cardbuttons h1 {
+        width: 100%;
+        height: 100%;
+        white-space: wrap;
+        font-size: 2.5vh;
+        padding: 0;
+        margin: 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .lastcards .cards .card .cardbuttons .h1button {
+        width: fit-content;
+        height: fit-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+    }
+
+    .carddetail .carddetailpart .carddetailpart2 .lastcards .cards .card .cardbuttons .h1button p {
+        width: 100%;
+        height: 100%;
+        padding: 6px;
+    }
+
+    .collectionall {
+        width: 100%;
+        padding: 0;
+        height: 100%;
+    }
+
+
+
+    /* ///////////////////////////////////////////////////////////////////////////////////////////// */
+    .arrowdiv {
+        height: fit-content;
+        width: fit-content;
+        padding: 1rem 0.75rem 0.5rem 0.75rem;
+        color: black;
+        bottom: 1.5%;
+        right: 2%;
+    }
+
+    .arrowdiv .arrow {
+        color: black;
+    }
+
+    .arrowdiv:hover {
+        animation: arrowdivhover;
+        animation-duration: 0.5s;
+        animation-iteration-count: 1;
+        animation-timing-function: ease-out;
+        animation-fill-mode: forwards;
+        padding: 0.75rem;
+    }
+
+    .arrowdiv:hover .arrow {
+        animation-name: arrowhover;
+        animation-timing-function: ease-out;
+        animation-duration: 0.5s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+        transition: all;
+    }
+
+    @keyframes arrowdivhover {
+        0% {
+            opacity: 0;
+            background-color: transparent;
+        }
+
+        50% {
+            opacity: 0.5;
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+
+        100% {
+            opacity: 1;
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+    }
+
+    @keyframes arrowhover {
+        0% {
+            opacity: 0;
+            transform: scale(0%);
+        }
+
+        50% {
+            opacity: 0.5;
+            transform: scale(50%);
+        }
+
+        100% {
+            opacity: 1;
+            transform: scale(100%);
+        }
+
+    }
+
+
+    .openlogo {
+        animation-name: openlogo;
+        animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+        animation-timing-function: linear;
+        animation-duration: 0.5s;
+        animation-iteration-count: 1;
+        animation-direction: forwards;
+        animation-fill-mode: forwards;
+        transition: all;
+    }
+
+    .closelogo {
+        animation-name: closelogo;
+        animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+        animation-timing-function: linear;
+        animation-duration: 0.5s;
+        animation-iteration-count: 1;
+        transition: all;
+    }
+
+    .openmenu {
+        animation-name: openmenu;
+        animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+        animation-timing-function: linear;
+        animation-duration: 0.5s;
+        animation-iteration-count: 1;
+        transition: all;
+    }
+
+    .closemenu {
+        animation-name: closemenu;
+        animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+        animation-timing-function: linear;
+        animation-duration: 0.5s;
+        animation-direction: backwards;
+        animation-fill-mode: forwards;
+        animation-iteration-count: 1;
+        transition: all;
+    }
+
+    @keyframes openlogo {
+        0% {
+            transform: translateX(0%);
+        }
+
+        20% {
+            transform: translateX(120%);
+        }
+
+        40% {
+            transform: translateX(240%);
+        }
+
+        60% {
+            transform: translateX(360%);
+        }
+
+        80% {
+            transform: translateX(480%);
+        }
+
+        100% {
+            transform: translateX(600%);
+        }
+    }
+
+    @keyframes closelogo {
+        0% {
+            transform: translateX(600%);
+        }
+
+        20% {
+            transform: translateX(480%);
+        }
+
+        40% {
+            transform: translateX(360%);
+        }
+
+        60% {
+            transform: translateX(240%);
+        }
+
+        80% {
+            transform: translateX(120%);
+        }
+
+        100% {
+            transform: translateX(0%);
+        }
+    }
+
+    @keyframes openmenu {
+        0% {
+            transform: translateX(-100%);
+        }
+
+        20% {
+            transform: translateX(-80%);
+        }
+
+        40% {
+            transform: translateX(-60%);
+        }
+
+        60% {
+            transform: translateX(-40%);
+        }
+
+        80% {
+            transform: translateX(-20%);
+        }
+
+        100% {
+            transform: translateX(0%);
+        }
+    }
+
+    @keyframes closemenu {
+        0% {
+            transform: translateX(0%);
+        }
+
+        20% {
+            transform: translateX(-20%);
+        }
+
+        40% {
+            transform: translateX(-40%);
+        }
+
+        60% {
+            transform: translateX(-60%);
+        }
+
+        80% {
+            transform: translateX(-80%);
+        }
+
+        100% {
+            transform: translateX(-100%);
+        }
+    }
+}

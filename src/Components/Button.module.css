@@ -1,0 +1,73 @@
+.btn {
+    display: inline-block;
+    position: relative;
+    background: none;
+    border: 2px solid transparent;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 0px 0px;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    transition: all 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+.btn span {
+    position: relative;
+    z-index: 1;
+}
+
+.btn::before,
+.btn::after {
+    content: "";
+    position: absolute;
+    width: 0px;
+    height: 2px;
+    background: #936D43;
+    transition: all 0.4s ease-in-out;
+}
+
+.btn span::before,
+.btn span::after {
+    padding: 0px 0px;
+    content: "";
+    position: absolute;
+    height: 0;
+    width: 2px;
+    background: #936D43;
+    
+    /* Border color */
+    transition: all 0.4s ease-in-out;
+}
+
+.btn::before {
+    top: 0;
+    left: 0;
+}
+
+.btn::after {
+    bottom: 0;
+    right: 0;
+}
+
+.btn span::before {
+    top: 0;
+    right: 0;
+}
+
+.btn span::after {
+    bottom: 0;
+    left: 0;
+}
+
+/* Hover effect */
+.btn:hover::before,
+.btn:hover::after {
+    width: 100%;
+}
+
+.btn:hover span::before,
+.btn:hover span::after {
+    height: 100%;
+}
