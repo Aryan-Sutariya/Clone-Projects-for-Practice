@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.box_button{
+    position: relative;
+    
+}
+
+.box_button::after {
+    content: "";
+    position: absolute;
+    left: auto;
+    bottom: 0.2rem;
+    width: 80%;
+    margin-left: auto;
+    height: 2px;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.box_button2::after {
+    content: "";
+    position: absolute;
+    left: auto;
+    bottom: 0.4rem;
+    width: 80%;
+    margin-left: auto;
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.8);
+}
